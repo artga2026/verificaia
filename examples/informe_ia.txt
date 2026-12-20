@@ -1,0 +1,4 @@
+Las ventas de enero fueron 120 unidades.
+El precio promedio de enero fue 99 euros.
+La tienda de Milan abrio en 2019.
+El margen neto crecio un 45 por ciento.

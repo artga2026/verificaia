@@ -1,3 +1,17 @@
+<p align="center"><img src="assets/logo.png" alt="VerificaIA logo" width="220"></p>
+
+# VerificaIA
+
+**Catch the numbers the AI invented, with exact citations.**
+
+![Local](https://img.shields.io/badge/local-yes-2ee6a8) ![No cloud](https://img.shields.io/badge/cloud-none-22d3ee) ![No API keys](https://img.shields.io/badge/API_keys-none-d4af37) ![Free on Agensi](https://img.shields.io/badge/Agensi-free-2ee6a8)
+
+<p align="center"><img src="assets/github-banner.png" alt="VerificaIA banner" width="100%"></p>
+
+<p align="center"><img src="assets/demo-report.png" alt="VerificaIA real demo output" width="100%"></p>
+
+*By Gastón ArtGa · ARTGA — how, verified. Local · No cloud · No API keys.*
+
 # VerificaIA
 
 **ES** — Audita lo que afirma una IA contra su fuente. Entra un informe y los
